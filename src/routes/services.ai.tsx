@@ -14,7 +14,7 @@ import {
   LineChart,
 } from "lucide-react";
 import { FadeUp } from "@/components/FadeUp";
-import aiHeroBg from "@/assets/us-ai-data-engineering.png";
+import aiHeroBg from "@/assets/us-ai-data-engineering.webp";
 import { pageHead } from "@/lib/seo";
 
 export const Route = createFileRoute("/services/ai")({

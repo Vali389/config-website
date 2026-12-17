@@ -1,7 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
 import { motion } from "motion/react";
-import ctaBg from "@/assets/cta-aerial-city.png";
+import ctaBg from "@/assets/cta-aerial-city.webp";
 
 interface CTASectionProps {
   image?: string;

@@ -2,7 +2,7 @@ import { useState } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { motion } from "motion/react";
 import { Rocket, BellRing, Handshake, FileText, Upload, Send, CheckCircle2, Search, ArrowRight } from "lucide-react";
-import careersHeroBg from "@/assets/us-carrer.png";
+import careersHeroBg from "@/assets/us-carrer.webp";
 import {
   Select,
   SelectContent,

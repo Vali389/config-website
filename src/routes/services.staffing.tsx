@@ -19,7 +19,7 @@ import {
   Award,
 } from "lucide-react";
 import { FadeUp } from "@/components/FadeUp";
-import staffingHeroBg from "@/assets/us-it-staffing-solutions-bg.png";
+import staffingHeroBg from "@/assets/us-it-staffing-solutions-bg.webp";
 import workforceStaffingTeam from "@/assets/staffing_western_team.jpg";
 import { pageHead } from "@/lib/seo";
 

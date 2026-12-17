@@ -8,7 +8,7 @@ import {
   ArrowRight,
 } from "lucide-react";
 import { JOBS, DEPARTMENTS, LOCATIONS } from "@/data/jobs";
-import careersHeroBg from "@/assets/us-carrer.png";
+import careersHeroBg from "@/assets/us-carrer.webp";
 import {
   Select,
   SelectContent,

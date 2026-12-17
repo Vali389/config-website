@@ -15,7 +15,7 @@ export const DEFAULT_DESCRIPTION =
   "ConfigUSA delivers IT staffing, SAP and enterprise application services, cloud, AI and engineering talent to help US businesses accelerate critical technology initiatives.";
 
 export const LINKEDIN_URL = "https://www.linkedin.com/company/configusain/";
-export const LINKEDIN_POSTS_URL = "https://www.linkedin.com/company/configusain/posts/";
+export const LINKEDIN_PAGE_URL = "https://www.linkedin.com/company/configusain/home/";
 
 /** Normalise a pathname to its canonical form (no query/hash, no trailing slash). */
 export function canonicalPath(pathname: string): string {

@@ -8,7 +8,7 @@ import {
   Clock,
   FileCheck,
 } from "lucide-react";
-import managedDeliveryHero from "@/assets/us-MSP & VMS Programs-bg.png";
+import managedDeliveryHero from "@/assets/us-MSP & VMS Programs-bg.webp";
 import { TechTicker } from "@/components/TechTicker";
 import { pageHead } from "@/lib/seo";
 

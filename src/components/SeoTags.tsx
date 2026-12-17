@@ -37,12 +37,14 @@ export function SeoTags() {
     select: (s) => {
       let title: string | undefined;
       let description: string | undefined;
+      let noindex = false;
       const present: Record<string, true> = {};
       for (const match of s.matches) {
         for (const m of ((match as { meta?: MetaEntry[] }).meta ?? []) as MetaEntry[]) {
           if (!m) continue;
           if (m.title) title = m.title;
           if (m.name === "description" && m.content) description = m.content;
+          if (m.name === "robots" && m.content?.includes("noindex")) noindex = true;
           const key = m.property ?? m.name;
           if (key) present[key] = true;
         }
@@ -51,13 +53,15 @@ export function SeoTags() {
         path: s.location.pathname,
         title,
         description,
+        noindex,
         present: Object.keys(present),
       });
     },
   });
 
-  const notFound = useSyncExternalStore(subscribe, getNotFound, () => false);
-  const { path, title, description, present } = JSON.parse(serialized) as {
+  const notFoundPage = useSyncExternalStore(subscribe, getNotFound, () => false);
+  const { path, title, description, noindex, present } = JSON.parse(serialized) as {
+    noindex: boolean;
     path: string;
     title?: string;
     description?: string;
@@ -67,6 +71,8 @@ export function SeoTags() {
   const pageTitle = title ?? DEFAULT_TITLE;
   const pageDescription = description ?? DEFAULT_DESCRIPTION;
   const url = canonicalUrl(path);
+  // No canonical / og:url for pages that must not be indexed.
+  const notFound = notFoundPage || noindex;
 
   return (
     <>

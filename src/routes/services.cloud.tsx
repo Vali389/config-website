@@ -9,7 +9,7 @@ import {
   Cpu,
   Lock,
 } from "lucide-react";
-import cloudInfraHero from "@/assets/us-cloud-infrastructure.png";
+import cloudInfraHero from "@/assets/us-cloud-infrastructure.webp";
 import storyCloud from "@/assets/cloud_western_team.jpg";
 import { TechTicker } from "@/components/TechTicker";
 import { pageHead } from "@/lib/seo";

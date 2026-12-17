@@ -18,12 +18,12 @@ import {
   ArrowRight,
 } from "lucide-react";
 import { IndustryDetail } from "@/components/IndustryDetail";
-import heroHealthcare from "@/assets/Healthcare & Life Sciences-hero-bg.png";
-import heroFinancial from "@/assets/Banking & Financial Services-hero-bg.png";
-import heroGovernment from "@/assets/Government & Public Sector-hero-bg.png";
-import heroManufacturing from "@/assets/Manufacturing & Industrial-hero-bg.png";
-import heroRetail from "@/assets/Retail & Consumer Goods-hero-bg.png";
-import heroTechnology from "@/assets/Technology & Digital Services-hero-bg.png";
+import heroHealthcare from "@/assets/Healthcare & Life Sciences-hero-bg.webp";
+import heroFinancial from "@/assets/Banking & Financial Services-hero-bg.webp";
+import heroGovernment from "@/assets/Government & Public Sector-hero-bg.webp";
+import heroManufacturing from "@/assets/Manufacturing & Industrial-hero-bg.webp";
+import heroRetail from "@/assets/Retail & Consumer Goods-hero-bg.webp";
+import heroTechnology from "@/assets/Technology & Digital Services-hero-bg.webp";
 
 import indHealthcare from "@/assets/ind-healthcare.jpg";
 import indFinancial from "@/assets/ind-financial.jpg";

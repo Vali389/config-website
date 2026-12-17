@@ -18,7 +18,7 @@ import indGovernment from "@/assets/ind-government.jpg";
 import indManufacturing from "@/assets/ind-manufacturing.jpg";
 import indTechnology from "@/assets/ind-technology.jpg";
 import indRetail from "@/assets/ind-retail.jpg";
-import industriesHeroBg from "@/assets/Industry Solutions-bg.png";
+import industriesHeroBg from "@/assets/Industry Solutions-bg.webp";
 import { FadeUp } from "@/components/FadeUp";
 import { TechTicker } from "@/components/TechTicker";
 import { pageHead } from "@/lib/seo";

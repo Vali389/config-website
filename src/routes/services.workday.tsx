@@ -7,7 +7,7 @@ import {
   Building2,
   Users,
 } from "lucide-react";
-import workdayHeroBg from "@/assets/us-workdaysolutions.png";
+import workdayHeroBg from "@/assets/us-workdaysolutions.webp";
 import workdayEnterpriseTeam from "@/assets/workday_western_team.jpg";
 import { FadeUp } from "@/components/FadeUp";
 import { pageHead } from "@/lib/seo";

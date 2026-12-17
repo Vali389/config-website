@@ -17,7 +17,7 @@ import {
   Info,
 } from "lucide-react";
 import { FadeUp } from "@/components/FadeUp";
-import gccHeroBg from "@/assets/us-gcc-bg.png";
+import gccHeroBg from "@/assets/us-gcc-bg.webp";
 import gccEnterpriseHub from "@/assets/gcc-enterprise-hub.jpg";
 import { pageHead } from "@/lib/seo";
 

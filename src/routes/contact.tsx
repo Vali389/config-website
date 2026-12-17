@@ -25,7 +25,7 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select";
-import contactHeroBg from "@/assets/us-contact.png";
+import contactHeroBg from "@/assets/us-contact.webp";
 import { InteractiveLeafletMap } from "@/components/InteractiveLeafletMap";
 import { CorporateToast } from "@/components/CorporateToast";
 import { pageHead } from "@/lib/seo";

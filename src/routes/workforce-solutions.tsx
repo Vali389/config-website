@@ -15,7 +15,7 @@ import {
   Scale,
 } from "lucide-react";
 import { FadeUp } from "@/components/FadeUp";
-import engagementModelsHeroBg from "@/assets/us-workforce-solutions-bg.png";
+import engagementModelsHeroBg from "@/assets/us-workforce-solutions-bg.webp";
 import whoWeAreMeeting from "@/assets/why_us_western_team.jpg";
 import { pageHead } from "@/lib/seo";
 

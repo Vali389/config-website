@@ -14,7 +14,7 @@ import {
   LineChart,
 } from "lucide-react";
 import { FadeUp } from "@/components/FadeUp";
-import fdeHeroBg from "@/assets/us-fde-bg.png";
+import fdeHeroBg from "@/assets/us-fde-bg.webp";
 import usFdeTeam from "@/assets/case_study_western_team.jpg";
 import { pageHead } from "@/lib/seo";
 

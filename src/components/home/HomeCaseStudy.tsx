@@ -1,6 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { ArrowRight, Rocket, Clock, Star } from "lucide-react";
-import caseStudyBuilding from "@/assets/featured_case_study_building.png";
+import caseStudyBuilding from "@/assets/featured_case_study_building.webp";
 import { FadeUp } from "@/components/FadeUp";
 
 export function HomeCaseStudy() {

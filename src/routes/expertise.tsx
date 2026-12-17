@@ -14,13 +14,13 @@ import {
   Code2,
 } from "lucide-react";
 import { FadeUp } from "@/components/FadeUp";
-import expertiseHeroBg from "@/assets/Enterprise Applications-bg.png";
-import palantirHeroImg from "@/assets/Palantir Foundry & AIP Services-bg.png";
-import cloudHeroImg from "@/assets/Cloud & Infrastructure-bg.png";
-import digitalHeroImg from "@/assets/Technology Consulting & Resource Augmentation-bg.png";
-import aiHeroImg from "@/assets/AI, Data & Digital Engineering-bg.png";
-import sapHeroImg from "@/assets/SAP Solutions-bg.png";
-import workdayHeroImg from "@/assets/workday-solutions-bg.png";
+import expertiseHeroBg from "@/assets/Enterprise Applications-bg.webp";
+import palantirHeroImg from "@/assets/Palantir Foundry & AIP Services-bg.webp";
+import cloudHeroImg from "@/assets/Cloud & Infrastructure-bg.webp";
+import digitalHeroImg from "@/assets/Technology Consulting & Resource Augmentation-bg.webp";
+import aiHeroImg from "@/assets/AI, Data & Digital Engineering-bg.webp";
+import sapHeroImg from "@/assets/SAP Solutions-bg.webp";
+import workdayHeroImg from "@/assets/workday-solutions-bg.webp";
 import { pageHead } from "@/lib/seo";
 
 export const Route = createFileRoute("/expertise")({

@@ -13,7 +13,7 @@ import {
   Sparkles,
 } from "lucide-react";
 import { FadeUp } from "@/components/FadeUp";
-import globalDeliveryHeroBg from "@/assets/global-delivery-bg.png";
+import globalDeliveryHeroBg from "@/assets/global-delivery-bg.webp";
 import deliveryGovernanceImg from "@/assets/global_delivery_governance_western.jpg";
 import { pageHead } from "@/lib/seo";
 

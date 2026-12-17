@@ -10,7 +10,7 @@ import {
   ShieldCheck,
   Building2,
 } from "lucide-react";
-import consultingHero from "@/assets/us-technoligyconsulting-resource-argumentations.png";
+import consultingHero from "@/assets/us-technoligyconsulting-resource-argumentations.webp";
 import techTeamImg from "@/assets/software-consulting-team.jpg";
 import { TechTicker } from "@/components/TechTicker";
 import { pageHead } from "@/lib/seo";

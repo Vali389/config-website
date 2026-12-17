@@ -10,7 +10,7 @@ import {
   Layers,
   Workflow,
 } from "lucide-react";
-import serviceSapImg from "@/assets/us-sap-solutions.png";
+import serviceSapImg from "@/assets/us-sap-solutions.webp";
 import sapEnterpriseTeam from "@/assets/sap_western_team.jpg";
 import { FadeUp } from "@/components/FadeUp";
 import { pageHead } from "@/lib/seo";

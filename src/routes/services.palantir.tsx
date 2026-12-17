@@ -11,7 +11,7 @@ import {
   Check,
 } from "lucide-react";
 import { FadeUp } from "@/components/FadeUp";
-import palantirHeroBg from "@/assets/us-palntirand -specialist-workoforce.png";
+import palantirHeroBg from "@/assets/us-palntirand -specialist-workoforce.webp";
 import palantirSpecialistTeam from "@/assets/palantir_western_team.jpg";
 import { pageHead } from "@/lib/seo";
 

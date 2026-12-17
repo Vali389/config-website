@@ -10,7 +10,7 @@ import {
 } from "lucide-react";
 import { FadeUp } from "@/components/FadeUp";
 import enterprisePlatformsMesh from "@/assets/enterprise-platforms-mesh.jpg";
-import erpHeroBg from "@/assets/Enterprise Applications-bg.png";
+import erpHeroBg from "@/assets/Enterprise Applications-bg.webp";
 import sapEnterpriseTeam from "@/assets/sap_western_team.jpg";
 import { pageHead } from "@/lib/seo";
 
