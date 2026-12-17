@@ -10,16 +10,10 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select";
+import { pageHead } from "@/lib/seo";
 
 export const Route = createFileRoute("/submit-resume")({
-  head: () => ({
-    meta: [
-      { title: "Submit Your Resume — Join Our Talent Network | ConfigUSA" },
-      { name: "description", content: "Upload your resume to join ConfigUSA's talent network. Get matched to roles, receive job alerts, and let our recruiters find your next opportunity." },
-      { property: "og:title", content: "Submit Your Resume — ConfigUSA" },
-      { property: "og:description", content: "Join the ConfigUSA talent network." },
-    ],
-  }),
+  head: () => pageHead("/submit-resume"),
   component: Page,
 });
 

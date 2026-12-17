@@ -4,16 +4,10 @@ import { motion, AnimatePresence } from "motion/react";
 import { Plus, Building2, UserRound, ArrowRight, MessageCircleQuestion } from "lucide-react";
 import { LightHero } from "@/components/LightHero";
 import heroFaq from "@/assets/hero-faq.jpg";
+import { pageHead } from "@/lib/seo";
 
 export const Route = createFileRoute("/faq")({
-  head: () => ({
-    meta: [
-      { title: "FAQs — Answers for Employers & Candidates | ConfigUSA" },
-      { name: "description", content: "Common questions about hiring with ConfigUSA and finding your next role — answered for both employers and candidates." },
-      { property: "og:title", content: "FAQs — ConfigUSA" },
-      { property: "og:description", content: "Answers for employers and candidates." },
-    ],
-  }),
+  head: () => pageHead("/faq"),
   component: Page,
 });
 

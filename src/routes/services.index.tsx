@@ -20,24 +20,10 @@ import {
 } from "lucide-react";
 import servicesHeroBg from "@/assets/Engagement Models-bg.jpg";
 import { FadeUp } from "@/components/FadeUp";
+import { pageHead } from "@/lib/seo";
 
 export const Route = createFileRoute("/services/")({
-  head: () => ({
-    meta: [
-      { title: "Solutions & Enterprise Capabilities — ConfigUSA" },
-      {
-        name: "description",
-        content:
-          "ConfigUSA provides comprehensive enterprise solutions across three core pillars: Enterprise Talent, Workforce Solutions, and Technology Consulting. From targeted staffing to dedicated engineering pods and GCC enablement.",
-      },
-      { property: "og:title", content: "Enterprise Solutions & Capabilities | ConfigUSA" },
-      {
-        property: "og:description",
-        content:
-          "Enterprise Talent, Workforce Solutions, and Technology Consulting & Resource Augmentation.",
-      },
-    ],
-  }),
+  head: () => pageHead("/services"),
   component: CapabilitiesOverviewPage,
 });
 

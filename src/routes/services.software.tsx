@@ -13,32 +13,10 @@ import {
 import consultingHero from "@/assets/us-technoligyconsulting-resource-argumentations.png";
 import techTeamImg from "@/assets/software-consulting-team.jpg";
 import { TechTicker } from "@/components/TechTicker";
+import { pageHead } from "@/lib/seo";
 
 export const Route = createFileRoute("/services/software")({
-  head: () => ({
-    meta: [
-      {
-        title:
-          "Technology Consulting & Resource Augmentation — ConfigUSA",
-      },
-      {
-        name: "description",
-        content:
-          "ConfigUSA helps organizations strengthen project teams by providing access to specialized technology professionals who can support implementation initiatives, system enhancements, integrations, modernization programs, and ongoing application requirements.",
-      },
-      {
-        property: "og:title",
-        content:
-          "Technology Consulting & Resource Augmentation — ConfigUSA",
-      },
-      {
-        property: "og:description",
-        content:
-          "The expertise to support your most important technology initiatives. Specialized resource augmentation for enterprise systems, cloud platforms, data engineering, and modernization.",
-      },
-      { property: "og:type", content: "website" },
-    ],
-  }),
+  head: () => pageHead("/services/software"),
   component: TechnologyConsultingPage,
 });
 

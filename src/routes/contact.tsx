@@ -28,24 +28,10 @@ import {
 import contactHeroBg from "@/assets/us-contact.png";
 import { InteractiveLeafletMap } from "@/components/InteractiveLeafletMap";
 import { CorporateToast } from "@/components/CorporateToast";
+import { pageHead } from "@/lib/seo";
 
 export const Route = createFileRoute("/contact")({
-  head: () => ({
-    meta: [
-      { title: "Contact ConfigUSA — Tell Us What You Need to Achieve" },
-      {
-        name: "description",
-        content:
-          "Whether you are building a team, addressing a specialist skill gap or exploring a technology initiative, share a few details. Our team will review the requirement and identify the appropriate next step.",
-      },
-      { property: "og:title", content: "Contact ConfigUSA" },
-      {
-        property: "og:description",
-        content:
-          "Tell us what you need to achieve. Enterprise technology, specialist workforce and GCC enquiries.",
-      },
-    ],
-  }),
+  head: () => pageHead("/contact"),
   component: ContactPage,
 });
 

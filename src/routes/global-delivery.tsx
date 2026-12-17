@@ -15,29 +15,10 @@ import {
 import { FadeUp } from "@/components/FadeUp";
 import globalDeliveryHeroBg from "@/assets/global-delivery-bg.png";
 import deliveryGovernanceImg from "@/assets/global_delivery_governance_western.jpg";
+import { pageHead } from "@/lib/seo";
 
 export const Route = createFileRoute("/global-delivery")({
-  head: () => ({
-    meta: [
-      {
-        title: "Global Delivery — ConfigUSA",
-      },
-      {
-        name: "description",
-        content:
-          "ConfigUSA works with clients across defined markets and delivery locations, aligning talent access, communication and operating practices to each engagement.",
-      },
-      {
-        property: "og:title",
-        content: "Global Delivery | ConfigUSA",
-      },
-      {
-        property: "og:description",
-        content:
-          "A delivery model aligned to your business and geography. Onshore leadership, dedicated delivery centres and integrated governance.",
-      },
-    ],
-  }),
+  head: () => pageHead("/global-delivery"),
   component: GlobalDeliveryPage,
 });
 

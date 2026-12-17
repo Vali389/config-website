@@ -5,6 +5,8 @@
  * sitemap and structured data. Keep it in sync with public/robots.txt and
  * scripts/generate-sitemap.mjs.
  */
+import seoPages from "@/data/seo-pages.json";
+
 export const SITE_URL = "https://configusa.com";
 export const SITE_NAME = "ConfigUSA";
 
@@ -25,4 +27,27 @@ export function canonicalPath(pathname: string): string {
 export function canonicalUrl(pathname: string): string {
   const path = canonicalPath(pathname);
   return path === "/" ? `${SITE_URL}/` : `${SITE_URL}${path}`;
+}
+
+type PageMeta = { title: string; description: string };
+const PAGES = seoPages as Record<string, PageMeta>;
+
+/**
+ * Route head() for a page: title, description and matching Open Graph /
+ * Twitter tags, read from src/data/seo-pages.json (the single source of
+ * per-page metadata, also used at build time by scripts/prerender-pages.mjs).
+ */
+export function pageHead(path: string, fallback?: PageMeta) {
+  const page = PAGES[path] ??
+    fallback ?? { title: DEFAULT_TITLE, description: DEFAULT_DESCRIPTION };
+  return {
+    meta: [
+      { title: page.title },
+      { name: "description", content: page.description },
+      { property: "og:title", content: page.title },
+      { property: "og:description", content: page.description },
+      { name: "twitter:title", content: page.title },
+      { name: "twitter:description", content: page.description },
+    ],
+  };
 }

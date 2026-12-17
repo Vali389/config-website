@@ -1,0 +1,202 @@
+{
+  "/": {
+    "title": "IT Staffing, SAP & Technology Solutions | ConfigUSA",
+    "description": "ConfigUSA helps US businesses access specialist technology talent, engineering capability and delivery teams for IT staffing, SAP, cloud and AI initiatives."
+  },
+  "/about": {
+    "title": "About ConfigUSA | Technology & Workforce Solutions",
+    "description": "ConfigUSA is a New Jersey-based technology and workforce solutions company connecting businesses with specialist IT talent, expertise and delivery capability."
+  },
+  "/services": {
+    "title": "Enterprise IT Solutions & Talent Services | ConfigUSA",
+    "description": "Explore ConfigUSA solutions across enterprise talent, workforce solutions and technology consulting, from targeted IT staffing to dedicated engineering teams."
+  },
+  "/services/staffing": {
+    "title": "IT Staffing & Tech Recruitment Services | ConfigUSA",
+    "description": "IT staffing for US enterprises: contract, contract-to-hire and direct-hire placement across software engineering, cloud, AI, data and enterprise platforms."
+  },
+  "/services/sap": {
+    "title": "SAP Solutions & Specialist SAP Talent | ConfigUSA",
+    "description": "Specialist SAP talent across S/4HANA, FICO, MM/SD, ABAP, integration and cloud, with functional, technical and transformation expertise for enterprise programs."
+  },
+  "/services/workday": {
+    "title": "Workday Talent Solutions & Optimization | ConfigUSA",
+    "description": "ConfigUSA sources specialized Workday talent across HCM, Financial Management, Integrations, Reporting and Payroll to support enterprise transformation."
+  },
+  "/services/enterprise-applications": {
+    "title": "Enterprise Applications Talent & Support | ConfigUSA",
+    "description": "Specialist talent and delivery support across Workday, SAP, MuleSoft and Salesforce, aligned to your platform environment, program stage and operating needs."
+  },
+  "/services/software": {
+    "title": "Technology Consulting & Resource Augmentation | ConfigUSA",
+    "description": "Strengthen project teams with specialized technology professionals for implementations, system enhancements, integrations, modernization and ongoing support."
+  },
+  "/services/cloud": {
+    "title": "Cloud, DevOps & Cybersecurity Talent | ConfigUSA",
+    "description": "Specialized cloud and infrastructure talent across AWS, Microsoft Azure, Google Cloud, DevOps, Kubernetes and cybersecurity for secure, scalable environments."
+  },
+  "/services/ai": {
+    "title": "AI & Intelligent Automation Solutions | ConfigUSA",
+    "description": "Move AI from experimentation to execution with use-case discovery, document processing, intelligent assistants, predictive analytics and agentic workflows."
+  },
+  "/services/forward-deployed-engineering": {
+    "title": "Forward-Deployed Engineering Services | ConfigUSA",
+    "description": "Embedded engineering talent working alongside your business and technology teams, close to the problem and focused on delivering clearly defined outcomes."
+  },
+  "/services/palantir": {
+    "title": "Palantir Foundry & AIP Specialist Talent | ConfigUSA",
+    "description": "Specialist professionals for Palantir Foundry, AIP and complex data and analytics environments, available through technical staffing and team augmentation."
+  },
+  "/services/assessment": {
+    "title": "Digital Skills Assessments for Hiring | ConfigUSA",
+    "description": "Data-driven candidate assessments that evaluate technical skills, aptitude and cultural fit, helping hiring teams make faster, better-informed hiring decisions."
+  },
+  "/services/managed-delivery": {
+    "title": "MSP & VMS Workforce Program Support | ConfigUSA",
+    "description": "Structured recruitment, quality candidate submissions, onboarding coordination and compliance awareness for MSP and VMS enterprise workforce programs."
+  },
+  "/workforce-solutions": {
+    "title": "Flexible Workforce Solutions & Staffing Models | ConfigUSA",
+    "description": "Contract staffing, permanent recruitment, dedicated engineering pods, managed delivery and hybrid models. Choose the workforce solution that fits your goals."
+  },
+  "/gcc": {
+    "title": "Global Capability Centre (GCC) Talent Solutions | ConfigUSA",
+    "description": "Build and scale your Global Capability Centre with leadership hiring, specialist engineering talent and workforce solutions aligned to your GCC growth plans."
+  },
+  "/global-delivery": {
+    "title": "Global Delivery Model: Onshore & Offshore | ConfigUSA",
+    "description": "A delivery model aligned to your business and geography, combining onshore leadership, dedicated delivery centres and integrated governance for each engagement."
+  },
+  "/expertise": {
+    "title": "Technology Expertise: SAP, Workday, Cloud & AI | ConfigUSA",
+    "description": "Specialist capabilities across Palantir Foundry & AIP, SAP S/4HANA, Workday, cloud infrastructure, enterprise AI, data engineering and product engineering."
+  },
+  "/process": {
+    "title": "Our Recruitment & Delivery Process | ConfigUSA",
+    "description": "A transparent recruitment methodology, from discovery and sourcing to screening, placement and post-placement support, for every technology engagement."
+  },
+  "/industries": {
+    "title": "Industries We Serve: Sector-Aligned IT Talent | ConfigUSA",
+    "description": "Specialized technology talent and workforce solutions for financial services, healthcare, logistics, manufacturing, technology and retail organizations."
+  },
+  "/industries/financial": {
+    "title": "Financial Services Technology Talent | ConfigUSA",
+    "description": "Specialist technology talent for financial services: scale transaction engines, secure ledger APIs and protect core assets with compliance-aware delivery."
+  },
+  "/industries/healthcare": {
+    "title": "Healthcare & Life Sciences IT Talent | ConfigUSA",
+    "description": "Technology talent for healthcare and life sciences, delivering patient-centered digital health services and secure interoperability under strict compliance."
+  },
+  "/industries/government": {
+    "title": "Logistics & Supply Chain Technology Talent | ConfigUSA",
+    "description": "Technology talent supporting supply chain visibility, telemetry, analytics, warehouse management and resilient distribution operations for logistics teams."
+  },
+  "/industries/manufacturing": {
+    "title": "Manufacturing & Industrial IT Talent | ConfigUSA",
+    "description": "Technology talent for manufacturers: optimize industrial supply chains, support ERP and SAP rollouts and automate plant-floor telemetry and analytics."
+  },
+  "/industries/technology": {
+    "title": "Technology & SaaS Engineering Talent | ConfigUSA",
+    "description": "Scale your product roadmap with full-stack developer squads and cloud-native infrastructure talent for technology, SaaS and digital services companies."
+  },
+  "/industries/retail": {
+    "title": "Retail & E-commerce Technology Talent | ConfigUSA",
+    "description": "Technology talent for retail and e-commerce: fast headless storefronts, AI-powered search and personalization, and synchronized global inventory systems."
+  },
+  "/case-studies": {
+    "title": "Case Studies: Technology & Workforce Delivery | ConfigUSA",
+    "description": "Delivery examples across technology, engineering and workforce solutions, explaining the business context, the work undertaken and the outcomes achieved."
+  },
+  "/case-studies/specialist-workforce-mobilisation": {
+    "title": "Scaling a Tech Programme with Specialist Talent | ConfigUSA",
+    "description": "How ConfigUSA rapidly assembled, screened and embedded a 40-engineer specialist squad into high-throughput cloud modernization pipelines for an enterprise."
+  },
+  "/case-studies/gcc-establishment-rampup": {
+    "title": "Engineering Hub for a Global Financial Firm | ConfigUSA",
+    "description": "End-to-end talent strategy, executive search and cross-border delivery scaling to establish an engineering hub for a tier-1 financial enterprise."
+  },
+  "/case-studies/enterprise-platform-modernization": {
+    "title": "Cloud ERP & Integration Specialist Deployment | ConfigUSA",
+    "description": "Specialist deployment moving supply chain architecture to a modern cloud ERP and unified integration fabric across 14 distribution centers."
+  },
+  "/case-studies/ai-intelligent-solutions": {
+    "title": "Healthcare Document Intelligence Case Study | ConfigUSA",
+    "description": "An intelligent document extraction and clinical knowledge discovery pipeline for healthcare operations, delivered under strict HIPAA governance."
+  },
+  "/resources": {
+    "title": "Insights on Technology, Talent & GCCs | ConfigUSA",
+    "description": "Practical perspectives on enterprise AI, GCC growth, forward-deployed engineering, enterprise platforms and the workforce models shaping technology decisions."
+  },
+  "/resources/enterprise-ai-from-concept-to-production": {
+    "title": "Enterprise AI Use Cases: Concept to Production | ConfigUSA",
+    "description": "A disciplined framework for identifying high-value AI applications while establishing appropriate data governance, security controls and human oversight."
+  },
+  "/resources/global-capability-centre-evolution": {
+    "title": "GCC Evolution: Building Value Beyond Cost | ConfigUSA",
+    "description": "How progressive enterprises are evolving their India GCC hubs into autonomous engineering drivers, innovation pods and global delivery centers."
+  },
+  "/resources/forward-deployed-engineering-bridge": {
+    "title": "Forward-Deployed Engineering: Business to Code | ConfigUSA",
+    "description": "Why technical teams embedded directly alongside operational leaders accelerate delivery velocity and reduce workflow friction in enterprise programs."
+  },
+  "/resources/navigating-enterprise-talent-acquisition": {
+    "title": "Specialized Enterprise Talent Acquisition | ConfigUSA",
+    "description": "Balancing contract velocity, contract-to-hire evaluation and dedicated delivery pods when hiring in high-demand enterprise technology sectors."
+  },
+  "/careers": {
+    "title": "Careers: Technology & Engineering Jobs | ConfigUSA",
+    "description": "Explore current technology, engineering and platform roles at ConfigUSA, or share your profile to be matched with opportunities that fit your skills and goals."
+  },
+  "/careers/job/senior-react-developer": {
+    "title": "Senior React Developer Job, Plainsboro NJ | ConfigUSA",
+    "description": "Build cloud-native web applications for enterprise clients across healthcare, financial services and technology, owning front-end architecture."
+  },
+  "/careers/job/sap-fico-consultant": {
+    "title": "SAP FICO Consultant Job, Hyderabad | ConfigUSA",
+    "description": "Lead SAP FICO implementations and S/4HANA migrations for global enterprise clients, translating complex finance requirements into compliant configurations."
+  },
+  "/careers/job/cloud-devops-engineer": {
+    "title": "Cloud DevOps Engineer Job, Remote US | ConfigUSA",
+    "description": "Design and automate cloud infrastructure and CI/CD pipelines that keep enterprise platforms fast, secure and reliable at scale. Remote role in the US."
+  },
+  "/careers/job/ai-ml-engineer": {
+    "title": "AI / ML Engineer Job, Remote (US) | ConfigUSA",
+    "description": "Design and deploy machine learning and generative AI solutions that turn enterprise data into measurable business value. Remote role based in the US."
+  },
+  "/careers/job/palantir-foundry-aip-engineer": {
+    "title": "Palantir Foundry / AIP Data Engineer Job | ConfigUSA",
+    "description": "Join our Palantir candidate pipeline. Build ontology models, PySpark pipelines and AIP generative workflows for enterprise programs. Remote role in the US."
+  },
+  "/careers/job/talent-acquisition-specialist": {
+    "title": "Talent Acquisition Specialist Job, Plainsboro NJ | ConfigUSA",
+    "description": "Source and engage top technology talent, build strong candidate relationships and deliver an outstanding hiring experience for our enterprise clients."
+  },
+  "/careers/job/business-analyst-bfsi": {
+    "title": "Business Analyst (BFSI) Job, Hyderabad | ConfigUSA",
+    "description": "Bridge business and technology teams on banking and financial services initiatives, turning stakeholder needs into clear, actionable requirements."
+  },
+  "/faq": {
+    "title": "FAQs for Employers & Job Candidates | ConfigUSA",
+    "description": "Answers to common questions about hiring technology talent with ConfigUSA and about finding your next role, for both employers and job candidates."
+  },
+  "/contact": {
+    "title": "Contact ConfigUSA | IT Staffing & Technology Enquiries",
+    "description": "Building a team, filling a specialist skill gap or exploring a technology initiative? Share a few details and our team will identify the right next step."
+  },
+  "/request-talent": {
+    "title": "Request Talent: Hire IT Professionals | ConfigUSA",
+    "description": "Tell us your hiring needs and our staffing team will contact you within one business day with qualified, pre-vetted technology professionals."
+  },
+  "/submit-resume": {
+    "title": "Submit Your Resume | Join Our Talent Network | ConfigUSA",
+    "description": "Upload your resume to join the ConfigUSA talent network, get matched to relevant technology roles and let our recruiters find your next opportunity."
+  },
+  "/privacy": {
+    "title": "Privacy Policy | ConfigUSA",
+    "description": "How ConfigUSA collects, uses, shares and protects personal information, including SMS communications, cookies, data retention and your privacy rights."
+  },
+  "/terms": {
+    "title": "Terms & Conditions | ConfigUSA",
+    "description": "The terms that govern your use of the ConfigUSA website and services, including SMS disclosure, intellectual property, disclaimers and liability limits."
+  }
+}

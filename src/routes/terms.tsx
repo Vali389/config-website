@@ -1,13 +1,9 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { LegalPage, type LegalSection } from "@/components/LegalPage";
+import { pageHead } from "@/lib/seo";
 
 export const Route = createFileRoute("/terms")({
-  head: () => ({
-    meta: [
-      { title: "Terms & Conditions — ConfigUSA" },
-      { name: "description", content: "The terms that govern your use of the ConfigUSA website and services." },
-    ],
-  }),
+  head: () => pageHead("/terms"),
   component: () => (
     <LegalPage
       kind="Terms & Conditions"

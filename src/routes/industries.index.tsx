@@ -21,29 +21,10 @@ import indRetail from "@/assets/ind-retail.jpg";
 import industriesHeroBg from "@/assets/Industry Solutions-bg.png";
 import { FadeUp } from "@/components/FadeUp";
 import { TechTicker } from "@/components/TechTicker";
+import { pageHead } from "@/lib/seo";
 
 export const Route = createFileRoute("/industries/")({
-  head: () => ({
-    meta: [
-      {
-        title: "Industries We Serve — Sector-Aligned Capabilities | ConfigUSA",
-      },
-      {
-        name: "description",
-        content:
-          "ConfigUSA connects global enterprises with specialized technology talent, agile workforce solutions, and forward-deployed engineering across Financial Services, Healthcare, Government, Manufacturing, Technology, and Retail.",
-      },
-      {
-        property: "og:title",
-        content: "Industries We Serve | ConfigUSA",
-      },
-      {
-        property: "og:description",
-        content:
-          "Industry Understanding. Technology Expertise. Workforce Confidence. Deep sector domain knowledge paired with pre-vetted specialist talent.",
-      },
-    ],
-  }),
+  head: () => pageHead("/industries"),
   component: IndustriesIndexPage,
 });
 

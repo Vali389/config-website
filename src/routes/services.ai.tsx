@@ -15,24 +15,10 @@ import {
 } from "lucide-react";
 import { FadeUp } from "@/components/FadeUp";
 import aiHeroBg from "@/assets/us-ai-data-engineering.png";
+import { pageHead } from "@/lib/seo";
 
 export const Route = createFileRoute("/services/ai")({
-  head: () => ({
-    meta: [
-      { title: "AI & Intelligent Solutions — ConfigUSA" },
-      {
-        name: "description",
-        content:
-          "ConfigUSA supports organisations seeking to apply AI, data and intelligent automation to real business challenges. We focus on identifying relevant use cases, assembling the right expertise and helping teams progress from proof of concept towards secure, usable solutions.",
-      },
-      { property: "og:title", content: "AI & Intelligent Solutions | ConfigUSA" },
-      {
-        property: "og:description",
-        content:
-          "Move AI from experimentation to business execution. Knowledge discovery, document processing, intelligent assistants, predictive analytics and agentic workflows.",
-      },
-    ],
-  }),
+  head: () => pageHead("/services/ai"),
   component: AISolutionsPage,
 });
 

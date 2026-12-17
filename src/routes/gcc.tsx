@@ -19,29 +19,10 @@ import {
 import { FadeUp } from "@/components/FadeUp";
 import gccHeroBg from "@/assets/us-gcc-bg.png";
 import gccEnterpriseHub from "@/assets/gcc-enterprise-hub.jpg";
+import { pageHead } from "@/lib/seo";
 
 export const Route = createFileRoute("/gcc")({
-  head: () => ({
-    meta: [
-      {
-        title: "GCC Solutions — ConfigUSA",
-      },
-      {
-        name: "description",
-        content:
-          "Global Capability Centres are evolving from cost-focused operations into strategic hubs for technology, data, engineering and business services. ConfigUSA supports organisations with specialist talent and workforce solutions aligned to their GCC growth plans.",
-      },
-      {
-        property: "og:title",
-        content: "GCC Solutions | ConfigUSA",
-      },
-      {
-        property: "og:description",
-        content:
-          "Build and scale your GCC with the right talent and workforce strategy. Leadership hiring, specialist engineering talent and lifecycle support.",
-      },
-    ],
-  }),
+  head: () => pageHead("/gcc"),
   component: GCCSolutionsPage,
 });
 

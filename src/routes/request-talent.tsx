@@ -11,16 +11,10 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select";
+import { pageHead } from "@/lib/seo";
 
 export const Route = createFileRoute("/request-talent")({
-  head: () => ({
-    meta: [
-      { title: "Request Talent — Hire Top Professionals Faster | ConfigUSA" },
-      { name: "description", content: "Tell us your hiring needs and our staffing experts will contact you within one business day with qualified, pre-vetted professionals." },
-      { property: "og:title", content: "Request Talent — ConfigUSA" },
-      { property: "og:description", content: "Hire top talent faster with ConfigUSA." },
-    ],
-  }),
+  head: () => pageHead("/request-talent"),
   component: Page,
 });
 

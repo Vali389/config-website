@@ -10,30 +10,10 @@ import {
 } from "lucide-react";
 import managedDeliveryHero from "@/assets/us-MSP & VMS Programs-bg.png";
 import { TechTicker } from "@/components/TechTicker";
+import { pageHead } from "@/lib/seo";
 
 export const Route = createFileRoute("/services/managed-delivery")({
-  head: () => ({
-    meta: [
-      {
-        title: "MSP & VMS Programs — ConfigUSA",
-      },
-      {
-        name: "description",
-        content:
-          "Enterprise workforce delivery with discipline, responsiveness, and accountability across managed service provider (MSP) and vendor management system (VMS) environments.",
-      },
-      {
-        property: "og:title",
-        content: "MSP & VMS Programs — ConfigUSA",
-      },
-      {
-        property: "og:description",
-        content:
-          "ConfigUSA supports enterprise managed workforce programs through structured recruitment, high-quality candidate submissions, onboarding coordination, and compliance awareness.",
-      },
-      { property: "og:type", content: "website" },
-    ],
-  }),
+  head: () => pageHead("/services/managed-delivery"),
   component: MSPVMSPage,
 });
 

@@ -1,0 +1,47 @@
+# ConfigUSA — Hostinger (Apache / LiteSpeed) configuration.
+# Ships with the build (public/ is copied to dist/). Upload it together with
+# the rest of dist/ to public_html. HTTP -> HTTPS is already enforced by
+# Hostinger, so it is not repeated here.
+
+Options -Indexes -MultiViews
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+
+  # 1. www.configusa.com -> https://configusa.com (single 301, keeps path and query)
+  RewriteCond %{HTTP_HOST} ^www\.configusa\.com$ [NC]
+  RewriteRule ^(.*)$ https://configusa.com/$1 [R=301,L]
+
+  # 2. Pre-rendered page files are only served through their clean URLs.
+  RewriteCond %{THE_REQUEST} \s/_pages/ [NC]
+  RewriteRule ^ - [R=404,L]
+
+  # 3. Remove trailing slash from page URLs (not from real directories).
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule ^(.+)/$ /$1 [R=301,L]
+
+  # 4. Real files (assets, sitemap.xml, robots.txt, favicon) are served as-is.
+  RewriteCond %{REQUEST_FILENAME} -f
+  RewriteRule ^ - [L]
+
+  # 5. Clean page URL -> pre-rendered page (HTTP 200).
+  RewriteCond %{DOCUMENT_ROOT}/_pages/$1.html -f
+  RewriteRule ^(.+)$ /_pages/$1.html [L]
+
+  # Anything else is a genuine 404 and gets /404.html (noindex) with status 404.
+</IfModule>
+
+<IfModule mod_headers.c>
+  # Hashed JS/CSS bundles (dist/assets) can be cached for a long time; HTML must revalidate.
+  <FilesMatch "\.(js|css)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+  <FilesMatch "\.html$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+  Header set X-Content-Type-Options "nosniff"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>

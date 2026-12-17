@@ -31,29 +31,10 @@ import certMwbe from "@/assets/cert-mwbe.jpg";
 import certSbe from "@/assets/cert-sbe.jpg";
 import certSam from "@/assets/cert-sam.jpg";
 import certEverify from "@/assets/cert-everify.png";
+import { pageHead } from "@/lib/seo";
 
 export const Route = createFileRoute("/about")({
-  head: () => ({
-    meta: [
-      {
-        title: "About ConfigUSA — Enterprise Technology & Workforce Solutions",
-      },
-      {
-        name: "description",
-        content:
-          "ConfigUSA is an enterprise technology and workforce solutions organisation connecting businesses with the talent, expertise and capabilities they need.",
-      },
-      {
-        property: "og:title",
-        content: "About ConfigUSA — Enterprise Technology & Workforce Solutions",
-      },
-      {
-        property: "og:description",
-        content:
-          "Bridging critical enterprise technology talent gaps with high-velocity deployment and compliance. Enterprise technology and workforce partner of choice.",
-      },
-    ],
-  }),
+  head: () => pageHead("/about"),
   component: AboutPage,
 });
 

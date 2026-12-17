@@ -21,24 +21,10 @@ import digitalHeroImg from "@/assets/Technology Consulting & Resource Augmentati
 import aiHeroImg from "@/assets/AI, Data & Digital Engineering-bg.png";
 import sapHeroImg from "@/assets/SAP Solutions-bg.png";
 import workdayHeroImg from "@/assets/workday-solutions-bg.png";
+import { pageHead } from "@/lib/seo";
 
 export const Route = createFileRoute("/expertise")({
-  head: () => ({
-    meta: [
-      { title: "Technology Expertise & Enterprise Platforms — ConfigUSA" },
-      {
-        name: "description",
-        content:
-          "Specialist technology capabilities across Palantir Foundry & AIP, SAP S/4HANA, Workday, Cloud Infrastructure, Enterprise AI, Data Engineering, and Digital Product Engineering.",
-      },
-      { property: "og:title", content: "Technology Expertise | ConfigUSA" },
-      {
-        property: "og:description",
-        content:
-          "Practitioner-led technology capabilities spanning leading enterprise platforms and cloud architectures.",
-      },
-    ],
-  }),
+  head: () => pageHead("/expertise"),
   component: ExpertisePage,
 });
 

@@ -12,30 +12,10 @@ import {
 import cloudInfraHero from "@/assets/us-cloud-infrastructure.png";
 import storyCloud from "@/assets/cloud_western_team.jpg";
 import { TechTicker } from "@/components/TechTicker";
+import { pageHead } from "@/lib/seo";
 
 export const Route = createFileRoute("/services/cloud")({
-  head: () => ({
-    meta: [
-      {
-        title: "Cloud & Infrastructure Modernization | ConfigUSA",
-      },
-      {
-        name: "description",
-        content:
-          "Powering modern IT environments with specialized technology talent across AWS, Microsoft Azure, Google Cloud, DevOps, Kubernetes, and Cybersecurity.",
-      },
-      {
-        property: "og:title",
-        content: "Cloud & Infrastructure Expertise | ConfigUSA",
-      },
-      {
-        property: "og:description",
-        content:
-          "Powering Modern IT Environments with Specialized Technology Talent. Resilient IT architecture engineered for reliability, security, and scale.",
-      },
-      { property: "og:type", content: "website" },
-    ],
-  }),
+  head: () => pageHead("/services/cloud"),
   component: CloudInfrastructurePage,
 });
 

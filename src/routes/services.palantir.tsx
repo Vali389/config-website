@@ -13,29 +13,10 @@ import {
 import { FadeUp } from "@/components/FadeUp";
 import palantirHeroBg from "@/assets/us-palntirand -specialist-workoforce.png";
 import palantirSpecialistTeam from "@/assets/palantir_western_team.jpg";
+import { pageHead } from "@/lib/seo";
 
 export const Route = createFileRoute("/services/palantir")({
-  head: () => ({
-    meta: [
-      {
-        title: "Palantir Talent & Specialist Workforce — ConfigUSA",
-      },
-      {
-        name: "description",
-        content:
-          "ConfigUSA supports organisations seeking specialist professionals for complex data, analytics and enterprise technology environments. Where aligned to client requirements, we can help identify and engage talent with relevant platform and domain experience.",
-      },
-      {
-        property: "og:title",
-        content: "Palantir Talent & Specialist Workforce | ConfigUSA",
-      },
-      {
-        property: "og:description",
-        content:
-          "Specialist talent for data-driven enterprise platforms. Independent technical staffing and specialist team augmentation.",
-      },
-    ],
-  }),
+  head: () => pageHead("/services/palantir"),
   component: PalantirTalentPage,
 });
 

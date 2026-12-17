@@ -16,29 +16,10 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select";
+import { pageHead } from "@/lib/seo";
 
 export const Route = createFileRoute("/careers/")({
-  head: () => ({
-    meta: [
-      {
-        title: "Careers — Build Your Next Opportunity | ConfigUSA",
-      },
-      {
-        name: "description",
-        content:
-          "We connect technology professionals with opportunities that align with their skills, experience and career goals. Explore current openings and share your profile for relevant opportunities.",
-      },
-      {
-        property: "og:title",
-        content: "Careers at ConfigUSA",
-      },
-      {
-        property: "og:description",
-        content:
-          "Build your next opportunity with the right connection. Verified technology, engineering and platform roles.",
-      },
-    ],
-  }),
+  head: () => pageHead("/careers"),
   component: CareersPage,
 });
 

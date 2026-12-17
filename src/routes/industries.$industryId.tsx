@@ -33,6 +33,7 @@ import indRetail from "@/assets/ind-retail.jpg";
 import indTechnology from "@/assets/software-consulting-team.jpg";
 
 import ctaIndustries from "@/assets/cta-industries.jpg";
+import { pageHead } from "@/lib/seo";
 
 const SLUG_MAP: Record<string, string> = {
   "financial-services": "financial",
@@ -44,24 +45,7 @@ const SLUG_MAP: Record<string, string> = {
 };
 
 export const Route = createFileRoute("/industries/$industryId")({
-  head: ({ params }) => {
-    const canonical = SLUG_MAP[params.industryId] ?? params.industryId;
-    const names: Record<string, string> = {
-      healthcare: "Healthcare & Life Sciences Solutions",
-      financial: "Banking & Financial Services Solutions",
-      government: "Logistics & Supply Chain Solutions",
-      manufacturing: "Manufacturing & Industrial Solutions",
-      retail: "Retail & Consumer Solutions",
-      technology: "Technology & IT Services Solutions",
-    };
-    const title = `${names[canonical] ?? "Industry Solutions"} — ConfigUSA`;
-    return {
-      meta: [
-        { title },
-        { name: "description", content: "Deep sector expertise combined with specialized digital talent to deliver modern technology outcomes." },
-      ],
-    };
-  },
+  head: ({ params }) => pageHead(`/industries/${SLUG_MAP[params.industryId] ?? params.industryId}`),
   loader: ({ params }) => {
     const canonical = SLUG_MAP[params.industryId] ?? params.industryId;
     const valid = ["healthcare", "financial", "government", "manufacturing", "retail", "technology"];

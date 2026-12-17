@@ -17,29 +17,10 @@ import {
 import { FadeUp } from "@/components/FadeUp";
 import engagementModelsHeroBg from "@/assets/us-workforce-solutions-bg.png";
 import whoWeAreMeeting from "@/assets/why_us_western_team.jpg";
+import { pageHead } from "@/lib/seo";
 
 export const Route = createFileRoute("/workforce-solutions")({
-  head: () => ({
-    meta: [
-      {
-        title: "Workforce Solutions — Flexible Enterprise Delivery Structures | ConfigUSA",
-      },
-      {
-        name: "description",
-        content:
-          "Explore ConfigUSA's flexible workforce solutions: contract staffing, permanent recruitment, dedicated engineering pods, managed delivery, and custom hybrid models aligned to your business outcomes.",
-      },
-      {
-        property: "og:title",
-        content: "Workforce Solutions | ConfigUSA",
-      },
-      {
-        property: "og:description",
-        content:
-          "From targeted specialist talent to fully managed delivery teams, choose the workforce solution that fits your operational goals, technical scope, and timeline.",
-      },
-    ],
-  }),
+  head: () => pageHead("/workforce-solutions"),
   component: WorkforceSolutionsPage,
 });
 

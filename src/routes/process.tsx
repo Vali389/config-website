@@ -13,16 +13,10 @@ import {
 } from "lucide-react";
 import { LightHero } from "@/components/LightHero";
 import heroProcess from "@/assets/hero-process.jpg";
+import { pageHead } from "@/lib/seo";
 
 export const Route = createFileRoute("/process")({
-  head: () => ({
-    meta: [
-      { title: "Our Process — How ConfigUSA Delivers Talent | ConfigUSA" },
-      { name: "description", content: "A transparent, proven recruitment methodology — from discovery and sourcing to screening, placement, and post-placement support." },
-      { property: "og:title", content: "Our Process — ConfigUSA" },
-      { property: "og:description", content: "How ConfigUSA delivers exceptional talent, step by step." },
-    ],
-  }),
+  head: () => pageHead("/process"),
   component: Page,
 });
 

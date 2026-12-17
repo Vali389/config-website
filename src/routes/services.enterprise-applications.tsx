@@ -12,29 +12,10 @@ import { FadeUp } from "@/components/FadeUp";
 import enterprisePlatformsMesh from "@/assets/enterprise-platforms-mesh.jpg";
 import erpHeroBg from "@/assets/Enterprise Applications-bg.png";
 import sapEnterpriseTeam from "@/assets/sap_western_team.jpg";
+import { pageHead } from "@/lib/seo";
 
 export const Route = createFileRoute("/services/enterprise-applications")({
-  head: () => ({
-    meta: [
-      {
-        title: "Enterprise Applications — ConfigUSA",
-      },
-      {
-        name: "description",
-        content:
-          "Enterprise platforms support essential business processes. ConfigUSA helps clients identify specialist talent and delivery support aligned to their platform environment, programme stage and operating needs.",
-      },
-      {
-        property: "og:title",
-        content: "Enterprise Applications | ConfigUSA",
-      },
-      {
-        property: "og:description",
-        content:
-          "The right expertise across critical enterprise platforms. Workday, SAP, MuleSoft and Salesforce talent and delivery support.",
-      },
-    ],
-  }),
+  head: () => pageHead("/services/enterprise-applications"),
   component: EnterpriseApplicationsPage,
 });
 

@@ -21,29 +21,10 @@ import {
 import { FadeUp } from "@/components/FadeUp";
 import staffingHeroBg from "@/assets/us-it-staffing-solutions-bg.png";
 import workforceStaffingTeam from "@/assets/staffing_western_team.jpg";
+import { pageHead } from "@/lib/seo";
 
 export const Route = createFileRoute("/services/staffing")({
-  head: () => ({
-    meta: [
-      {
-        title: "IT Staffing & Talent Solutions — Specialized Tech Recruitment | ConfigUSA",
-      },
-      {
-        name: "description",
-        content:
-          "Accelerate engineering velocity with ConfigUSA's IT staffing and talent solutions: contract staffing, contract-to-hire, and direct-hire technical placement across software engineering, cloud, AI, data, and enterprise platforms.",
-      },
-      {
-        property: "og:title",
-        content: "IT Staffing & Talent Solutions | ConfigUSA",
-      },
-      {
-        property: "og:description",
-        content:
-          "Specialized IT talent. Precision delivery. Rapid deployment. Contract staffing, contract-to-hire, direct placement, and dedicated tech pods.",
-      },
-    ],
-  }),
+  head: () => pageHead("/services/staffing"),
   component: ITStaffingSolutionsPage,
 });
 

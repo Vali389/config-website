@@ -10,29 +10,10 @@ import {
 import workdayHeroBg from "@/assets/us-workdaysolutions.png";
 import workdayEnterpriseTeam from "@/assets/workday_western_team.jpg";
 import { FadeUp } from "@/components/FadeUp";
+import { pageHead } from "@/lib/seo";
 
 export const Route = createFileRoute("/services/workday")({
-  head: () => ({
-    meta: [
-      {
-        title: "Workday Talent Solutions & Optimization — ConfigUSA",
-      },
-      {
-        name: "description",
-        content:
-          "ConfigUSA helps enterprises source specialized Workday talent across HCM, Financial Management, Integrations, Reporting, and Payroll.",
-      },
-      {
-        property: "og:title",
-        content: "Workday Talent Solutions | ConfigUSA",
-      },
-      {
-        property: "og:description",
-        content:
-          "Specialized Workday Expertise for Enterprise Transformation and Operational Excellence.",
-      },
-    ],
-  }),
+  head: () => pageHead("/services/workday"),
   component: WorkdayPage,
 });
 

@@ -18,27 +18,15 @@ import {
   VERIFIED_CASE_STUDIES,
   type CaseStudy,
 } from "@/data/caseStudies";
+import { pageHead } from "@/lib/seo";
 
 export const Route = createFileRoute("/case-studies/$slug")({
   head: ({ params }) => {
     const cs = findCaseStudy(params.slug);
-    const title = `${cs.title} — ConfigUSA Case Study`;
-    return {
-      meta: [
-        { title },
-        {
-          name: "description",
-          content:
-            cs.subtitle ||
-            `Documented case study: ${cs.title} in ${cs.sector} delivering ${cs.metric}.`,
-        },
-        { property: "og:title", content: title },
-        {
-          property: "og:description",
-          content: cs.subtitle || `Verified execution outcomes by ConfigUSA.`,
-        },
-      ],
-    };
+    return pageHead(`/case-studies/${cs.id}`, {
+      title: `${cs.title} | ConfigUSA`,
+      description: cs.subtitle || `Case study: ${cs.title} in ${cs.sector}.`,
+    });
   },
   loader: ({ params }) => {
     const cs = findCaseStudy(params.slug);

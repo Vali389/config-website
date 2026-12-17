@@ -14,29 +14,10 @@ import {
   VERIFIED_CASE_STUDIES,
   CASE_STUDY_STRUCTURE,
 } from "@/data/caseStudies";
+import { pageHead } from "@/lib/seo";
 
 export const Route = createFileRoute("/case-studies/")({
-  head: () => ({
-    meta: [
-      {
-        title: "Case Studies — Evidence of Execution | ConfigUSA",
-      },
-      {
-        name: "description",
-        content:
-          "Every engagement begins with a business need. Our case studies explain the context, the work undertaken and the outcomes achieved, using approved and verifiable information.",
-      },
-      {
-        property: "og:title",
-        content: "Case Studies — Evidence of Execution | ConfigUSA",
-      },
-      {
-        property: "og:description",
-        content:
-          "Evidence of execution—not just promises. Measurable delivery examples across technology, engineering and workforce solutions.",
-      },
-    ],
-  }),
+  head: () => pageHead("/case-studies"),
   component: CaseStudiesIndexPage,
 });
 

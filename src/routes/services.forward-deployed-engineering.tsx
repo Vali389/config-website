@@ -16,29 +16,10 @@ import {
 import { FadeUp } from "@/components/FadeUp";
 import fdeHeroBg from "@/assets/us-fde-bg.png";
 import usFdeTeam from "@/assets/case_study_western_team.jpg";
+import { pageHead } from "@/lib/seo";
 
 export const Route = createFileRoute("/services/forward-deployed-engineering")({
-  head: () => ({
-    meta: [
-      {
-        title: "Forward-Deployed Engineering — ConfigUSA",
-      },
-      {
-        name: "description",
-        content:
-          "Forward-Deployed Engineering brings technical specialists closer to the people, processes and systems they support. ConfigUSA can help clients identify and engage engineering talent to work alongside business and technology teams on defined priorities.",
-      },
-      {
-        property: "og:title",
-        content: "Forward-Deployed Engineering | ConfigUSA",
-      },
-      {
-        property: "og:description",
-        content:
-          "Engineering close to the problem. Delivery focused on outcomes. Embedded technical talent working alongside client operational teams.",
-      },
-    ],
-  }),
+  head: () => pageHead("/services/forward-deployed-engineering"),
   component: ForwardDeployedEngineeringPage,
 });
 

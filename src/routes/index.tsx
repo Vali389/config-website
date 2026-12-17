@@ -10,29 +10,10 @@ import { HomeEvidence } from "@/components/home/HomeEvidence";
 import { HomeCaseStudy } from "@/components/home/HomeCaseStudy";
 import { HomeInsights } from "@/components/home/HomeInsights";
 import { HomeFinalCTA } from "@/components/home/HomeFinalCTA";
+import { pageHead } from "@/lib/seo";
 
 export const Route = createFileRoute("/")({
-  head: () => ({
-    meta: [
-      {
-        title: "ConfigUSA — Technology. Talent. Transformation.",
-      },
-      {
-        name: "description",
-        content:
-          "ConfigUSA helps organisations access the technology expertise, engineering capability and specialist workforce needed to deliver critical business initiatives. From targeted talent solutions to dedicated delivery teams, we help clients move from requirement to execution with clarity and speed.",
-      },
-      {
-        property: "og:title",
-        content: "ConfigUSA — Technology. Talent. Transformation.",
-      },
-      {
-        property: "og:description",
-        content:
-          "The right expertise to solve complex technology and workforce challenges. Practical technology execution, specialist workforce solutions and scalable delivery models.",
-      },
-    ],
-  }),
+  head: () => pageHead("/"),
   component: HomePage,
 });
 

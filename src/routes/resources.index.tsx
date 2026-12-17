@@ -11,29 +11,10 @@ import {
 import insightsHeroBg from "@/assets/Insights & Perspectives-bg.jpg";
 import { FadeUp } from "@/components/FadeUp";
 import { ARTICLES } from "@/data/insights";
+import { pageHead } from "@/lib/seo";
 
 export const Route = createFileRoute("/resources/")({
-  head: () => ({
-    meta: [
-      {
-        title: "Insights & Perspectives — ConfigUSA",
-      },
-      {
-        name: "description",
-        content:
-          "Explore practical insights on the capabilities, people and operating models shaping enterprise technology and workforce decisions.",
-      },
-      {
-        property: "og:title",
-        content: "Insights & Perspectives | ConfigUSA",
-      },
-      {
-        property: "og:description",
-        content:
-          "Perspectives on technology, talent and enterprise transformation. Enterprise AI, GCC growth, forward-deployed engineering, enterprise platforms and workforce models.",
-      },
-    ],
-  }),
+  head: () => pageHead("/resources"),
   component: InsightsPage,
 });
 

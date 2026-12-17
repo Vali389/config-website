@@ -19,16 +19,14 @@ import {
 } from "lucide-react";
 import { getJob, JOBS } from "@/data/jobs";
 import { CorporateToast } from "@/components/CorporateToast";
+import { pageHead } from "@/lib/seo";
 
 export const Route = createFileRoute("/careers/job/$jobId")({
   head: ({ params }) => {
     const job = getJob(params.jobId);
-    return {
-      meta: [
-        { title: job ? `Apply for ${job.title} — ConfigUSA Careers` : "Job Not Found — ConfigUSA" },
-        { name: "description", content: job?.summary ?? "Explore open roles and apply at ConfigUSA." },
-      ],
-    };
+    return job
+      ? pageHead(`/careers/job/${job.id}`, { title: `${job.title} | ConfigUSA Careers`, description: job.summary })
+      : { meta: [{ title: "Job Not Found | ConfigUSA" }, { name: "robots", content: "noindex, follow" }] };
   },
   component: JobDetailPage,
 });

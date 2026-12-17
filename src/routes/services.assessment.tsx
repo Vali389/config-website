@@ -3,16 +3,10 @@ import { Code2, Brain, Users, Video, BarChart3, ShieldCheck, Settings2, Clipboar
 import { ServiceDetail } from "@/components/ServiceDetail";
 import img from "@/assets/service-assessment.jpg";
 import ctaAssessment from "@/assets/cta-assessment.jpg";
+import { pageHead } from "@/lib/seo";
 
 export const Route = createFileRoute("/services/assessment")({
-  head: () => ({
-    meta: [
-      { title: "Digital Assessment for Hiring — ConfigUSA" },
-      { name: "description", content: "AI-driven assessments that evaluate skills, aptitude, and cultural fit — cutting hiring time in half with better outcomes." },
-      { property: "og:title", content: "Digital Assessment" },
-      { property: "og:description", content: "Hire smarter with data-driven candidate evaluation." },
-    ],
-  }),
+  head: () => pageHead("/services/assessment"),
   component: Page,
 });
 

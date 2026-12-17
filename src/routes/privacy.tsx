@@ -1,13 +1,9 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { LegalPage, type LegalSection } from "@/components/LegalPage";
+import { pageHead } from "@/lib/seo";
 
 export const Route = createFileRoute("/privacy")({
-  head: () => ({
-    meta: [
-      { title: "Privacy Policy — ConfigUSA" },
-      { name: "description", content: "How ConfigUSA collects, uses, and protects your personal information." },
-    ],
-  }),
+  head: () => pageHead("/privacy"),
   component: () => (
     <LegalPage
       kind="Privacy Policy"

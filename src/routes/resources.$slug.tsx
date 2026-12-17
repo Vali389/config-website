@@ -11,6 +11,7 @@ import {
   Sparkles,
 } from "lucide-react";
 import { ARTICLES, type Article } from "@/data/insights";
+import { pageHead } from "@/lib/seo";
 
 function findArticle(slug?: string): Article {
   if (!slug) return ARTICLES[0];
@@ -33,21 +34,10 @@ function findArticle(slug?: string): Article {
 export const Route = createFileRoute("/resources/$slug")({
   head: ({ params }) => {
     const article = findArticle(params.slug);
-    const title = `${article.title} — ConfigUSA Insights`;
-    return {
-      meta: [
-        { title },
-        {
-          name: "description",
-          content: article.subtitle || "Enterprise technology and workforce insights from ConfigUSA.",
-        },
-        { property: "og:title", content: title },
-        {
-          property: "og:description",
-          content: article.subtitle || "Enterprise technology perspectives.",
-        },
-      ],
-    };
+    return pageHead(`/resources/${article.slug}`, {
+      title: `${article.title} | ConfigUSA`,
+      description: article.subtitle || "Enterprise technology and workforce insights from ConfigUSA.",
+    });
   },
   loader: ({ params }) => {
     const article = findArticle(params.slug);

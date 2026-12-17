@@ -13,29 +13,10 @@ import {
 import serviceSapImg from "@/assets/us-sap-solutions.png";
 import sapEnterpriseTeam from "@/assets/sap_western_team.jpg";
 import { FadeUp } from "@/components/FadeUp";
+import { pageHead } from "@/lib/seo";
 
 export const Route = createFileRoute("/services/sap")({
-  head: () => ({
-    meta: [
-      {
-        title: "SAP Solutions & Specialist Talent — ConfigUSA",
-      },
-      {
-        name: "description",
-        content:
-          "ConfigUSA provides specialized SAP talent across S/4HANA, FICO, MM/SD, ABAP, Integration, and Cloud for mission-critical enterprise environments.",
-      },
-      {
-        property: "og:title",
-        content: "SAP Solutions & Talent | ConfigUSA",
-      },
-      {
-        property: "og:description",
-        content:
-          "Specialized SAP Talent for Complex Enterprise Environments. Functional, technical, and transformation expertise.",
-      },
-    ],
-  }),
+  head: () => pageHead("/services/sap"),
   component: SapPage,
 });
 
