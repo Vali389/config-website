@@ -1,15 +1,21 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-US">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>ConfigUSA — Your Intelligent IT Partner | Staffing & Solutions</title>
-    <meta name="description" content="ConfigUSA delivers innovative IT solutions, staffing, SAP, and software development services to help businesses accelerate growth and build a future-ready workforce." />
+    <!-- Static SEO fallback for crawlers that do not run JavaScript.
+         Tags marked data-static-seo are removed on app start; per-page tags
+         are then rendered from each route's head() (see src/routes/__root.tsx). -->
+    <title data-static-seo>ConfigUSA — IT Staffing, SAP & Technology Solutions</title>
+    <meta data-static-seo name="description" content="ConfigUSA delivers IT staffing, SAP and enterprise application services, cloud, AI and engineering talent to help US businesses accelerate critical technology initiatives." />
+    <meta data-static-seo property="og:title" content="ConfigUSA — IT Staffing, SAP & Technology Solutions" />
+    <meta data-static-seo property="og:description" content="IT staffing, SAP, enterprise applications, cloud, AI and engineering talent for US businesses." />
+    <meta data-static-seo property="og:type" content="website" />
+    <meta data-static-seo property="og:url" content="https://configusa.com/" />
+    <meta data-static-seo property="og:site_name" content="ConfigUSA" />
+    <meta data-static-seo name="twitter:card" content="summary_large_image" />
+    <link data-static-seo rel="canonical" href="https://configusa.com/" />
     <meta name="author" content="ConfigUSA" />
-    <meta property="og:title" content="ConfigUSA — Your Intelligent IT Partner" />
-    <meta property="og:description" content="Premium IT staffing, software, SAP, and digital assessment services worldwide." />
-    <meta property="og:type" content="website" />
-    <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="alternate icon" type="image/x-icon" href="/favicon.ico" />
     <link rel="apple-touch-icon" href="/favicon.svg" />
@@ -19,24 +25,42 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Organization",
-        "name": "ConfigUSA",
-        "url": "https://config-website-ashen.vercel.app",
-        "logo": "https://config-website-ashen.vercel.app/favicon.svg",
-        "description": "Technology expertise, engineering capability and specialist workforce needed to deliver critical business initiatives.",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "666 Plainsboro Road, Suite 1237",
-          "addressLocality": "Plainsboro",
-          "addressRegion": "NJ",
-          "postalCode": "08536",
-          "addressCountry": "US"
-        },
-        "contactPoint": {
-          "@type": "ContactPoint",
-          "telephone": "+1-609-934-3184",
-          "contactType": "customer service"
-        }
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://configusa.com/#organization",
+            "name": "ConfigUSA",
+            "url": "https://configusa.com/",
+            "logo": "https://configusa.com/favicon.svg",
+            "description": "Technology expertise, engineering capability and specialist workforce needed to deliver critical business initiatives.",
+            "email": "info@configusa.com",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "666 Plainsboro Road, Suite 1237",
+              "addressLocality": "Plainsboro",
+              "addressRegion": "NJ",
+              "postalCode": "08536",
+              "addressCountry": "US"
+            },
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "telephone": "+1-609-934-3184",
+              "email": "info@configusa.com",
+              "contactType": "customer service",
+              "areaServed": "US",
+              "availableLanguage": "English"
+            },
+            "sameAs": ["https://www.linkedin.com/company/configusain/"]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://configusa.com/#website",
+            "name": "ConfigUSA",
+            "url": "https://configusa.com/",
+            "inLanguage": "en-US",
+            "publisher": { "@id": "https://configusa.com/#organization" }
+          }
+        ]
       }
     </script>
   </head>
@@ -45,4 +69,3 @@
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
-

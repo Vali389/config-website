@@ -1,6 +1,7 @@
 import React from "react";
 import { Link } from "@tanstack/react-router";
 import { Linkedin, Twitter } from "lucide-react";
+import { LINKEDIN_POSTS_URL } from "@/lib/seo";
 import { Logo } from "./Logo";
 
 function FooterLink({
@@ -54,10 +55,10 @@ export function Footer() {
             {/* Social Links */}
             <div className="mt-5 flex items-center gap-2.5">
               <a
-                href="https://www.linkedin.com/company/configusa"
+                href={LINKEDIN_POSTS_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="LinkedIn"
+                aria-label="ConfigUSA on LinkedIn"
                 className="flex h-8 w-8 items-center justify-center rounded-lg bg-[#0A66C2] text-white hover:opacity-90 hover:ring-2 hover:ring-[#102B4E] transition-all"
               >
                 <Linkedin className="h-4 w-4" />
