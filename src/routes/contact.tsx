@@ -454,7 +454,7 @@ function ContactPage() {
 
                   <div className="grid sm:grid-cols-2 gap-5">
                     <div>
-                      <label className="block text-xs font-bold text-[#102B4E] uppercase tracking-wider mb-2">
+                      <label htmlFor="areaOfInterest" className="block text-xs font-bold text-[#102B4E] uppercase tracking-wider mb-2">
                         Area of Interest *
                       </label>
                       <Select
@@ -463,7 +463,7 @@ function ContactPage() {
                           setValue("areaOfInterest", val, { shouldValidate: true, shouldDirty: true });
                         }}
                       >
-                        <SelectTrigger className="w-full h-11 bg-white border-slate-300">
+                        <SelectTrigger id="areaOfInterest" className="w-full h-11 bg-white border-slate-300">
                           <SelectValue placeholder="Select Area of Interest" />
                         </SelectTrigger>
                         <SelectContent>
@@ -477,7 +477,7 @@ function ContactPage() {
                     </div>
 
                     <div>
-                      <label className="block text-xs font-bold text-[#102B4E] uppercase tracking-wider mb-2">
+                      <label htmlFor="timeline" className="block text-xs font-bold text-[#102B4E] uppercase tracking-wider mb-2">
                         Expected Timeline (Optional)
                       </label>
                       <Select
@@ -486,7 +486,7 @@ function ContactPage() {
                           setValue("timeline", val, { shouldValidate: true, shouldDirty: true });
                         }}
                       >
-                        <SelectTrigger className="w-full h-11 bg-white border-slate-300">
+                        <SelectTrigger id="timeline" className="w-full h-11 bg-white border-slate-300">
                           <SelectValue placeholder="Select Expected Timeline" />
                         </SelectTrigger>
                         <SelectContent>
@@ -632,7 +632,7 @@ function ContactPage() {
                       {o.tag}
                     </span>
                   </div>
-                  <h4 className="text-base font-bold text-[#102B4E] tracking-tight mb-1.5 transition-colors duration-200 group-hover:text-[#102B4E]">{o.city}</h4>
+                  <h3 className="text-base font-bold text-[#102B4E] tracking-tight mb-1.5 transition-colors duration-200 group-hover:text-[#102B4E]">{o.city}</h3>
                   <p className="text-xs text-slate-600 leading-relaxed mb-4">{o.address}</p>
                 </div>
                 <div className="pt-3 border-t border-slate-100 flex items-center justify-between gap-2 text-xs font-semibold text-slate-700">

@@ -174,6 +174,8 @@ export function InteractiveLeafletMap() {
         });
 
         const marker = L.marker(loc.coords, { icon: customIcon }).addTo(map);
+        // Accessible name for the keyboard-focusable marker (no visible tooltip).
+        marker.getElement()?.setAttribute("aria-label", `${loc.name}, ${loc.city}, ${loc.country}`);
 
         marker.on("click", () => {
           setSelectedOffice(loc);
@@ -362,7 +364,7 @@ export function InteractiveLeafletMap() {
 
             {/* Bottom Section: Clickable List of the 3 Locations */}
             <div className="p-5 sm:p-6 space-y-2.5">
-              <p className="text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-2">
+              <p className="text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-2">
                 Select Office Location
               </p>
               {THREE_LOCATIONS.map((loc) => {
@@ -387,10 +389,10 @@ export function InteractiveLeafletMap() {
                         <p className="text-xs font-bold text-[#102B4E] truncate">
                           {loc.city}, {loc.country}
                         </p>
-                        <p className="text-[11px] text-slate-500 truncate">{loc.name}</p>
+                        <p className="text-[11px] text-slate-600 truncate">{loc.name}</p>
                       </div>
                     </div>
-                    <span className="text-[10px] font-semibold text-slate-400 shrink-0">
+                    <span className="text-[10px] font-semibold text-slate-600 shrink-0">
                       {loc.tag.split(" ")[0]}
                     </span>
                   </button>
