@@ -48,7 +48,7 @@ export function HomeWhyUs() {
           {/* Right Column: Photography with subtle hover zoom */}
           <FadeUp delay={0.15} className="lg:col-span-6">
             <div className="group relative rounded-2xl overflow-hidden border border-slate-200 shadow-md hover:shadow-xl transition-all duration-300">
-              <img
+              <img loading="lazy" decoding="async"
                 src={whyUsExecutiveTeam}
                 alt="Why ConfigUSA Disciplined Enterprise Execution"
                 className="w-full h-72 sm:h-84 object-cover object-center group-hover:scale-105 transition-transform duration-500"

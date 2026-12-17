@@ -27,7 +27,7 @@ export function HomeCaseStudy() {
               {/* Left Column: Building Thumbnail Photo */}
               <div className="md:col-span-3 lg:col-span-3">
                 <div className="relative rounded-xl overflow-hidden h-36 sm:h-40 md:h-36 lg:h-38 w-full bg-slate-100 border border-slate-200/80 shadow-xs">
-                  <img
+                  <img loading="lazy" decoding="async"
                     src={caseStudyBuilding}
                     alt="Scaling a Technology Programme with Specialised Engineering Talent"
                     className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"

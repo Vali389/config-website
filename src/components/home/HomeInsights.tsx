@@ -36,7 +36,7 @@ export function HomeInsights() {
                   >
                     <div>
                       <div className="relative h-36 overflow-hidden bg-slate-100">
-                        <img
+                        <img loading="lazy" decoding="async"
                           src={item.cardImage}
                           alt={item.title}
                           className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"

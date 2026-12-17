@@ -55,7 +55,7 @@ function InsightsPage() {
       {/* ─────────────────────────────────────────────────────────────────── */}
       <section className="relative min-h-[460px] lg:min-h-[520px] flex items-center bg-[#102B4E] text-white overflow-hidden pt-24 pb-10 lg:pt-28 lg:pb-12 border-b border-white/10">
         <div className="absolute inset-0 overflow-hidden pointer-events-none z-0">
-          <img
+          <img loading="eager" fetchPriority="high"
             src={insightsHeroBg}
             alt="Insights & Perspectives"
             className="h-full w-full object-cover object-[right_top] brightness-105 contrast-105"
@@ -172,7 +172,7 @@ function InsightsPage() {
                   className="group relative rounded-2xl border border-slate-200/80 bg-white overflow-hidden shadow-xs hover:-translate-y-1.5 hover:shadow-xl hover:border-[#245B91] transition-all duration-300 flex flex-col justify-between h-full before:absolute before:top-0 before:inset-x-0 before:h-1 before:bg-[#245B91] before:opacity-0 group-hover:before:opacity-100 before:transition-opacity before:z-20 block cursor-pointer"
                 >
                   <div className="relative h-56 overflow-hidden bg-slate-100">
-                    <img
+                    <img loading="lazy" decoding="async"
                       src={article.heroImage}
                       alt={article.title}
                       className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"

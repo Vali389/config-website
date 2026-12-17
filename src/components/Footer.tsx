@@ -77,9 +77,9 @@ export function Footer() {
 
           {/* Solutions Column */}
           <div>
-            <h4 className="text-[#102B4E] font-extrabold text-xs uppercase tracking-wider mb-3.5">
+            <h2 className="text-[#102B4E] font-extrabold text-xs uppercase tracking-wider mb-3.5">
               Solutions
-            </h4>
+            </h2>
             <ul className="space-y-1">
               <FooterLink to="/services/ai">AI & Intelligent Solutions</FooterLink>
               <FooterLink to="/services/forward-deployed-engineering">Forward-Deployed Engineering</FooterLink>
@@ -93,9 +93,9 @@ export function Footer() {
 
           {/* Industries Column */}
           <div>
-            <h4 className="text-[#102B4E] font-extrabold text-xs uppercase tracking-wider mb-3.5">
+            <h2 className="text-[#102B4E] font-extrabold text-xs uppercase tracking-wider mb-3.5">
               Industries
-            </h4>
+            </h2>
             <ul className="space-y-1">
               <FooterLink to="/industries" hash="financial-services">Financial Services</FooterLink>
               <FooterLink to="/industries" hash="healthcare-life-sciences">Healthcare & Life Sciences</FooterLink>
@@ -108,9 +108,9 @@ export function Footer() {
 
           {/* Company Column */}
           <div>
-            <h4 className="text-[#102B4E] font-extrabold text-xs uppercase tracking-wider mb-3.5">
+            <h2 className="text-[#102B4E] font-extrabold text-xs uppercase tracking-wider mb-3.5">
               Company
-            </h4>
+            </h2>
             <ul className="space-y-1">
               <FooterLink to="/about">About Us</FooterLink>
               <FooterLink to="/global-delivery">Global Delivery</FooterLink>
@@ -122,9 +122,9 @@ export function Footer() {
 
           {/* Insights Column */}
           <div>
-            <h4 className="text-[#102B4E] font-extrabold text-xs uppercase tracking-wider mb-3.5">
+            <h2 className="text-[#102B4E] font-extrabold text-xs uppercase tracking-wider mb-3.5">
               Insights
-            </h4>
+            </h2>
             <ul className="space-y-1">
               <FooterLink to="/resources" hash="perspectives">Perspectives</FooterLink>
               <FooterLink to="/case-studies">Case Studies</FooterLink>

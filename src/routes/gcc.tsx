@@ -134,7 +134,7 @@ function GCCSolutionsPage() {
       {/* ─────────────────────────────────────────────────────────────────── */}
       <section className="relative min-h-[460px] lg:min-h-[520px] flex items-center bg-[#102B4E] text-white overflow-hidden pt-24 pb-10 lg:pt-28 lg:pb-12 border-b border-white/10">
         <div className="absolute inset-0 overflow-hidden pointer-events-none z-0">
-          <img
+          <img loading="eager" fetchPriority="high"
             src={gccHeroBg}
             alt="GCC Solutions"
             className="h-full w-full object-cover object-[right_top] brightness-105 contrast-105"
@@ -372,7 +372,7 @@ function GCCSolutionsPage() {
 
             <div className="lg:col-span-5">
               <div className="relative rounded-2xl overflow-hidden border border-slate-200 shadow-lg">
-                <img
+                <img loading="lazy" decoding="async"
                   src={gccEnterpriseHub}
                   alt="Global Capability Centre in India"
                   className="w-full h-80 object-cover object-center"

@@ -36,7 +36,7 @@ function WorkdayPage() {
       {/* ─────────────────────────────────────────────────────────────────── */}
       <section className="relative min-h-[460px] lg:min-h-[520px] flex items-center overflow-hidden bg-[#102B4E] text-white pt-24 pb-10 lg:pt-28 lg:pb-12 border-b border-white/10">
         <div className="absolute inset-0 overflow-hidden pointer-events-none z-0">
-          <img
+          <img loading="eager" fetchPriority="high"
             src={workdayHeroBg}
             alt="Workday Enterprise Solutions"
             className="h-full w-full object-cover object-[right_center] md:object-[88%_center] brightness-110 contrast-[1.04]"
@@ -109,7 +109,7 @@ function WorkdayPage() {
 
               {/* Workday Integration Architecture Image */}
               <div className="mt-7 relative overflow-hidden rounded-xl border border-slate-200 shadow-md bg-slate-900 group">
-                <img
+                <img loading="lazy" decoding="async"
                   src={workdayEnterpriseTeam}
                   alt="ConfigUSA Workday Solutions & Integration Team"
                   className="w-full h-56 sm:h-72 object-cover object-center filter brightness-[1.05] contrast-[1.02] transition-transform duration-500 group-hover:scale-105"
@@ -118,7 +118,7 @@ function WorkdayPage() {
                   <span className="font-semibold text-white">
                     Workday Enterprise Cloud Integration & Prism Analytics
                   </span>
-                  <span className="text-[#C83B43] font-mono font-bold">
+                  <span className="text-[#F08A8F] font-mono font-bold">
                     HCM · FIN · PICOF · EIB
                   </span>
                 </div>

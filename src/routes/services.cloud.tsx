@@ -127,7 +127,7 @@ function CloudInfrastructurePage() {
 
               {/* Cloud Story Photo matching Navy Blue */}
               <div className="mt-7 relative overflow-hidden rounded-xl border border-slate-200 shadow-md bg-slate-900 group">
-                <img
+                <img loading="lazy" decoding="async"
                   src={storyCloud}
                   alt="ConfigUSA cloud architects configuring enterprise infrastructure"
                   className="w-full h-56 sm:h-72 object-cover object-center filter brightness-[1.08] contrast-[1.02] transition-transform duration-500 group-hover:scale-105"
@@ -136,7 +136,7 @@ function CloudInfrastructurePage() {
                   <span className="font-semibold text-white">
                     Cloud Modernization & DevOps Governance
                   </span>
-                  <span className="text-[#C83B43] font-mono font-bold">
+                  <span className="text-[#F08A8F] font-mono font-bold">
                     AWS · Azure · GCP
                   </span>
                 </div>

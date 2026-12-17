@@ -127,7 +127,7 @@ function ITStaffingSolutionsPage() {
       {/* ─────────────────────────────────────────────────────────────────── */}
       <section className="relative min-h-[460px] lg:min-h-[520px] flex items-center bg-[#102B4E] text-white overflow-hidden pt-24 pb-10 lg:pt-28 lg:pb-12 border-b border-white/10">
         <div className="absolute inset-0 overflow-hidden pointer-events-none z-0">
-          <img
+          <img loading="eager" fetchPriority="high"
             src={staffingHeroBg}
             alt="IT Staffing & Talent Solutions"
             className="h-full w-full object-cover object-[right_top] brightness-105 contrast-105"
@@ -311,7 +311,7 @@ function ITStaffingSolutionsPage() {
 
               <div className="lg:col-span-5">
                 <div className="relative rounded-2xl overflow-hidden border border-slate-200 shadow-lg">
-                  <img
+                  <img loading="lazy" decoding="async"
                     src={workforceStaffingTeam}
                     alt="ConfigUSA Technical Staffing & Recruitment Team"
                     className="w-full h-84 object-cover object-center filter brightness-[1.03] contrast-[1.02]"

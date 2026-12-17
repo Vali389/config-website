@@ -126,7 +126,7 @@ function TechnologyConsultingPage() {
 
               {/* Delivery Visual Image */}
               <div className="mt-7 relative overflow-hidden rounded-xl border border-slate-200 shadow-md bg-slate-900 group">
-                <img
+                <img loading="lazy" decoding="async"
                   src={techTeamImg}
                   alt="ConfigUSA Specialized Technology Engineers in Modern Collaboration"
                   className="w-full h-56 sm:h-72 object-cover object-center filter brightness-[1.06] contrast-[1.02] transition-transform duration-500 group-hover:scale-105"
@@ -135,7 +135,7 @@ function TechnologyConsultingPage() {
                   <span className="font-semibold text-white">
                     Specialized Technical Resources
                   </span>
-                  <span className="text-[#C83B43] font-mono font-bold">
+                  <span className="text-[#F08A8F] font-mono font-bold">
                     Targeted Expertise · Agile Pods
                   </span>
                 </div>

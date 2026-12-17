@@ -31,7 +31,7 @@ function CaseStudiesIndexPage() {
       {/* ─────────────────────────────────────────────────────────────────── */}
       <section className="relative min-h-[460px] lg:min-h-[520px] flex items-center bg-[#102B4E] text-white overflow-hidden pt-24 pb-10 lg:pt-28 lg:pb-12 border-b border-white/10">
         <div className="absolute inset-0 overflow-hidden pointer-events-none z-0">
-          <img
+          <img loading="eager" fetchPriority="high"
             src={caseStudiesHeroBg}
             alt="ConfigUSA Case Studies"
             className="h-full w-full object-cover object-[right_top] brightness-105 contrast-105"
@@ -156,7 +156,7 @@ function CaseStudiesIndexPage() {
                       params={{ slug: cs.id }}
                       className="lg:col-span-5 relative rounded-2xl overflow-hidden border border-slate-200/80 shadow-xs h-56 sm:h-64 bg-slate-100 block group/img"
                     >
-                      <img
+                      <img loading="lazy" decoding="async"
                         src={cs.image}
                         alt={cs.title}
                         className="w-full h-full object-cover transition-transform duration-500 group-hover/img:scale-105"

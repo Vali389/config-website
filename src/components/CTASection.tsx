@@ -20,7 +20,7 @@ export function CTASection({ image }: CTASectionProps) {
         style={{ minHeight: "380px" }}
       >
         {/* Background image */}
-        <img
+        <img loading="lazy" decoding="async"
           src={bgImg}
           alt=""
           className="absolute inset-0 h-full w-full object-cover"

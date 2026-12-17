@@ -243,7 +243,7 @@ function AboutPage() {
               {/* Left Column: Team Photography */}
               <div className="lg:col-span-5 relative">
                 <div className="group relative rounded-2xl overflow-hidden border border-slate-200 shadow-xl bg-slate-900">
-                  <img
+                  <img loading="lazy" decoding="async"
                     src={whoWeAreMeeting}
                     alt="ConfigUSA Team Collaborating"
                     className="w-full object-cover aspect-[4/3] filter brightness-[1.05] contrast-[1.02] transition-transform duration-500 group-hover:scale-105"

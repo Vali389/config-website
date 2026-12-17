@@ -6,7 +6,7 @@
 // right metadata without running JavaScript. Pages are written to
 // dist/_pages/<path>.html and served at their clean URLs by public/.htaccess.
 // It also writes dist/404.html (noindex) for unknown URLs.
-import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
+import { readFileSync, writeFileSync, mkdirSync, readdirSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 
@@ -15,6 +15,24 @@ const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const dist = join(root, "dist");
 const template = readFileSync(join(dist, "index.html"), "utf8");
 const pages = JSON.parse(readFileSync(join(root, "src/data/seo-pages.json"), "utf8"));
+// Page path -> hero (LCP) image, by its built file name without the content hash.
+// Preloading it lets the browser fetch the hero before the JavaScript runs.
+// If a hero image changes, update src/data/hero-images.json; unknown names are skipped.
+const heroImages = JSON.parse(readFileSync(join(root, "src/data/hero-images.json"), "utf8"));
+const builtAssets = readdirSync(join(dist, "assets"));
+const escRe = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+function heroPreload(path) {
+  const name = heroImages[path];
+  if (!name) return "";
+  const dot = name.lastIndexOf(".");
+  const re = new RegExp(`^${escRe(name.slice(0, dot))}-[A-Za-z0-9_-]{8}${escRe(name.slice(dot))}$`);
+  const file = builtAssets.find((f) => re.test(f));
+  if (!file) {
+    console.warn(`prerender: hero image not found for ${path}: ${name} (preload skipped)`);
+    return "";
+  }
+  return `\n    <link rel="preload" as="image" href="${esc(encodeURI(`/assets/${file}`))}" fetchpriority="high" />`;
+}
 
 const esc = (s) =>
   s.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
@@ -24,8 +42,9 @@ function setTag(html, pattern, replacement) {
   return html.replace(pattern, replacement);
 }
 
-function render({ title, description, url, noindex }) {
+function render({ title, description, url, noindex, preload = "" }) {
   let html = template;
+  if (preload) html = setTag(html, /<meta name="viewport"[^>]*\/>/, (m) => m + preload);
   html = setTag(
     html,
     /<title data-static-seo>[^<]*<\/title>/,
@@ -61,7 +80,7 @@ function render({ title, description, url, noindex }) {
 let count = 0;
 for (const [path, { title, description }] of Object.entries(pages)) {
   const url = path === "/" ? `${SITE_URL}/` : `${SITE_URL}${path}`;
-  const html = render({ title, description, url });
+  const html = render({ title, description, url, preload: heroPreload(path) });
   const file =
     path === "/" ? join(dist, "index.html") : join(dist, "_pages", `${path.slice(1)}.html`);
   mkdirSync(dirname(file), { recursive: true });

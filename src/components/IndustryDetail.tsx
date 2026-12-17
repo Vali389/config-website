@@ -47,7 +47,7 @@ export function IndustryDetail(p: IndustryDetailProps) {
       {/* ─────────────────────────────────────────────────────────────────── */}
       <section className="relative min-h-[500px] sm:min-h-[540px] lg:min-h-[580px] xl:min-h-[620px] flex items-center overflow-hidden bg-[#102B4E] text-white pt-24 pb-12 sm:pt-28 sm:pb-14 lg:pt-32 lg:pb-16 border-b border-[#1b3a63]">
         <div className="absolute inset-0 overflow-hidden pointer-events-none z-0">
-          <img
+          <img loading="eager" fetchPriority="high"
             src={p.heroImage}
             alt={p.eyebrow}
             className="h-full w-full object-cover object-[right_center] md:object-[88%_center] brightness-110 contrast-[1.04]"
@@ -102,7 +102,7 @@ export function IndustryDetail(p: IndustryDetailProps) {
             className="relative"
           >
             <div className="absolute -inset-3 rounded-[2rem] bg-blue-500/10 opacity-60 blur-2xl" />
-            <img src={p.overviewImage} alt={p.overviewHeading || "Industry overview"} className="relative rounded-2xl shadow-card border border-slate-200/80 w-full object-cover aspect-[4/3]" />
+            <img loading="lazy" decoding="async" src={p.overviewImage} alt={p.overviewHeading || "Industry overview"} className="relative rounded-2xl shadow-card border border-slate-200/80 w-full object-cover aspect-[4/3]" />
           </motion.div>
           <motion.div
             initial={{ opacity: 0, x: 30 }}
