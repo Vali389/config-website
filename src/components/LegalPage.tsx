@@ -1,9 +1,35 @@
 import React from "react";
 import { Mail, Calendar, ShieldCheck } from "lucide-react";
 
-export interface LegalSection {
+export interface LegalBlock {
+  paras?: string[];
+  bullets?: string[];
+  after?: string[];
+}
+
+export interface LegalSection extends LegalBlock {
   heading: string;
-  paras: string[];
+  subsections?: (LegalBlock & { heading: string })[];
+}
+
+function LegalBlockBody({ block }: { block: LegalBlock }) {
+  return (
+    <>
+      {block.paras?.map((p, j) => (
+        <p key={`p${j}`}>{p}</p>
+      ))}
+      {block.bullets && block.bullets.length > 0 && (
+        <ul className="list-disc pl-5 space-y-2 marker:text-[#C83B43]">
+          {block.bullets.map((b, j) => (
+            <li key={j}>{b}</li>
+          ))}
+        </ul>
+      )}
+      {block.after?.map((p, j) => (
+        <p key={`a${j}`}>{p}</p>
+      ))}
+    </>
+  );
 }
 
 export function LegalPage({
@@ -78,8 +104,14 @@ export function LegalPage({
                   </h2>
 
                   <div className="space-y-3.5 text-sm sm:text-[15px] text-slate-600 leading-relaxed pl-4 sm:pl-5">
-                    {s.paras.map((p, j) => (
-                      <p key={j}>{p}</p>
+                    <LegalBlockBody block={s} />
+                    {s.subsections?.map((sub) => (
+                      <div key={sub.heading} className="pt-2 space-y-2.5">
+                        <h3 className="text-[15px] sm:text-base font-semibold text-[#102B4E]">
+                          {sub.heading}
+                        </h3>
+                        <LegalBlockBody block={sub} />
+                      </div>
                     ))}
                   </div>
                 </div>
